@@ -4,7 +4,7 @@ import TaskCard from "./TaskCard";
 import TaskModal from "./TaskModal";
 import TaskChart from "./TaskChart";
 
-const SOCKET_URL = "http://localhost:5000";
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || "http://localhost:5000";
 
 function KanbanBoard() {
   const [socket, setSocket] = useState(null);
